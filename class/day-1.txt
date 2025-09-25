@@ -1,0 +1,13 @@
+<!DOCTYPE html> - it helps to identify the type of html version for the browser
+<html>
+<head>
+</head>
+<body>
+</body>
+</html>
+
+name -bold
+place- underline
+number- italic
+
+<a>-anchor tag

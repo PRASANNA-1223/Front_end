@@ -1,0 +1,49 @@
+forms
+meta helps for conversion using utf-8 it will be easy convert this into binary values
+
+to get input from user -<input>
+
+<input> - attributes 
+	placeholders
+	type- default it will take text
+
+in password we will eye in edge, but not in chrome
+
+
+consider notebook we use in schools we use label it right
+same here we will use label for inputs
+
+input tag type=submit we submit which will be a button
+
+value will help to change textcontent
+
+
+attribute - extra information or similar to constraint 
+
+alt- alternative text if img not loaded
+
+meta- binary conversion purpose
+
+how to create hyperlink
+
+what is structure
+
+what Is element
+
+how to add img
+
+diff bet href vs src
+
+for path - src 
+
+href - online link 
+
+what is diff bet td vs th
+
+type of list
+
+<li value=10> using value we can set a value for that element
+
+for vertical line we can not create using html
+
+<input type=file>

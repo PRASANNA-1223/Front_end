@@ -1,0 +1,30 @@
+meta has many purpose
+
+meta - charset - it will help us for encode many character
+
+meta name="viewport"- it helps to adjust display content based on the device
+
+meta name="keywords" - if a person use this keyword in a search engine ,then meta helps to push our web rank
+
+meta name="author" - if a person use this author in a search engine ,then meta helps to push our web rank
+
+in vsc it can't access the local disk in live server 
+but In notepad it can access the local disk 
+<video src="" controls> </video>
+or
+<video>
+<source src='' type="video/mp4"></source>
+</video>
+
+<audio src="" controls> </audio>
+or
+<audio>
+<audio src='' type="audio/mp3"></source>
+</audio>
+
+
+what is the diff iframe and video
+
+video- we can customize the control and when local video
+
+iframe- it can display the external source with same setting

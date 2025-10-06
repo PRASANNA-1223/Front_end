@@ -1,0 +1,107 @@
+/* home */
+header{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+header nav a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header nav a:hover{
+    color: rgb(151, 123, 70);
+    transition: all 1ms ease-out;
+    padding: 12px;
+    border-bottom: 3px solid;
+}
+
+/* home */
+
+/* BODY */
+
+body{
+background:linear-gradient(to bottom,rgb(53, 34, 137), rgb(43, 43, 190),rgb(37, 126, 199));
+
+}
+
+/* BODY */
+
+
+/* intro */
+.Intro{
+    width: fit-content;
+    margin: auto;
+    font: 1em sans-serif;
+}
+
+/* intro */
+
+/* technical */
+.technical{
+    border: solid 2px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tech1 h1{
+    border: solid 2px;
+    color: white;
+    background: linear-gradient(to left,green,rgb(93, 234, 93));
+    display: flex;
+    border: solid 2px black;
+}
+
+img{
+    width: 30px;
+    opacity: 0;
+}
+
+img:hover{
+    opacity: 1;
+}
+
+
+/* technical */
+
+
+
+
+/* contact */
+.inputlabel {
+  background: linear-gradient(to left, blue, rgb(0, 238, 255));
+  padding: 5px 10px;
+  display: grid;
+  justify-content: space-evenly;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+  position: relative;
+  margin-top: 10px;
+  padding-right: 40px;
+}
+
+.inputfield {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  margin-left: 20px;
+  padding-right: 70px;
+}
+
+.inputlabel:hover .inputfield {
+    opacity: 0.9;
+}
+
+.inputlabel:hover #message {
+    opacity: 0.9;
+}
+
+.inputdata{
+    width: max-content;
+    margin: auto;
+}
+/* contact */
+

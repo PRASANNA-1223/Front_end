@@ -1,0 +1,55 @@
+/* header */
+header img{
+    position: relative;
+    top: 0px;
+    left: 40px;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    border: white solid;
+    background-color: white;
+}
+
+/* header */
+
+
+/* main */
+.slider{
+    margin-top: 4px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: white;
+}
+
+.slider img{
+    padding: 10px;
+    position: relative;
+    
+}
+
+body{
+    background-color: rgb(191, 188, 192);
+}
+
+.top_deals{
+    margin-top: 4px;
+    display: flex;
+    width: 100%;
+    border: solid white;
+    justify-content: space-evenly;
+    background-color: white;
+}
+
+.top_deals img{
+    padding: 10px;
+}
+
+.top_deals img:hover{
+    position: relative;
+    bottom: 3px;
+}
+
+/* main */

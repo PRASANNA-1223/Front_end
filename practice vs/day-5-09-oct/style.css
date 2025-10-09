@@ -1,0 +1,42 @@
+.static{
+    position: static;
+    border: solid 2px;
+    top: 20px;
+    right: 80px;
+    background-color: red;
+}
+
+.relative{
+    position: relative;
+    border: solid 2px;
+    /* width: 400px; */
+    /* margin: auto; */
+      /* left: 200px; */
+    height: 400px;
+    background-color: orange;
+}
+
+.absolute{
+    position: sticky;
+    border: solid blue 2px;
+    /* margin-top: 30px; */
+    /* left:  200px; */
+    /* left: 200px; */
+    /* right: 1px; */
+    margin: 0% 0% 0% 50% ;
+    top: 2px;
+}
+
+.fixed{
+    position: fixed;
+    border: solid 3px;
+    right: 2px;
+    bottom: 0;
+    background-color: bisque;
+}
+
+.sticky h1{
+    position: sticky;
+    top: 20px;
+    border:solid 2px ;
+}

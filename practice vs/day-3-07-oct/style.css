@@ -1,0 +1,10 @@
+form{
+    /* border: solid 2px; */
+    /* width: 500px; */
+    width: max-content;
+    margin: 0 auto;
+}
+
+table td{
+    padding: 10px;
+}

@@ -1,0 +1,30 @@
+.flexDiv{
+    display: flex;
+    flex: 1;
+}
+
+.flexDiv div{
+    flex: 1;
+    border: solid red 1px;
+}
+
+.gridDiv{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 300px 300px;
+    gap: 20px;
+}
+
+body{
+    background-color: deepskyblue;
+}
+
+.gridDiv div{
+        
+        border: solid red 1px;
+}
+
+.gridDiv div:hover{
+    box-shadow: inset 100px 100px 200px gray;
+    transition: all 1s ease;
+}
